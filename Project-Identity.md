@@ -9,4 +9,5 @@ Pentru Culori m-am gândit la următoarele (m-am gândit să nu deranjeze la och
 FONTS:
 
 Pentru Font am găsit un articol care sugerează să folosim Arial pentru marimi de 12+ şi Verdana pentru marimi de 10.
-acesta este articolul http://www.awaionline.com/2011/10/the-best-fonts-to-use-in-print-online-and-email/
+
+Acesta este articolul http://www.awaionline.com/2011/10/the-best-fonts-to-use-in-print-online-and-email/
