@@ -8,6 +8,8 @@ Pentru Culori m-am gândit la următoarele (m-am gândit să nu deranjeze la och
 
 3. http://www.colourlovers.com/palette/44750/Hope
 
+4. http://www.colourlovers.com/palette/3737590/Runaway
+
 FONTS:
 
 Pentru Font am găsit un articol care sugerează să folosim Arial pentru marimi de 12+ şi Verdana pentru marimi de 10.
