@@ -8,9 +8,9 @@ Project Name: Paint With Voice
 
 \
 
-![image](storyboard_html_4d57c6e8.jpg)
+![image](pwv/images/storyboard_html_4d57c6e8.jpg)
 
-![image](storyboard_html_53f9ae3d.jpg)
+![image](pwv/images/storyboard_html_53f9ae3d.jpg)
 
 \1. Our application’s design proposes a new interaction method with a
 drawing application. Imagine a person that cannot use his/her hands in
@@ -30,9 +30,9 @@ Dad: - Well, I know a way we can solve this.
 
 \
 
-![image](storyboard_html_m4cff293.jpg)
+![image](pwv/images/storyboard_html_m4cff293.jpg)
 
-![image](storyboard_html_7987f4da.jpg)
+![image](pwv/images/storyboard_html_7987f4da.jpg)
 
 \3. And that’s how the father opens a new world to his son, *Paint With
 Voice*, a cool application that allows him to draw using only his voice.
@@ -52,9 +52,9 @@ the free style and see what’s happening!
 
 \
 
-![image](storyboard_html_mbe6bfed.jpg)
+![image](pwv/images/storyboard_html_mbe6bfed.jpg)
 
-![image](storyboard_html_m470e1d84.jpg)
+![image](pwv/images/storyboard_html_m470e1d84.jpg)
 
 \5. Child: Woo-how…! Even more options:
 
@@ -88,9 +88,9 @@ Child:
 Note: commands are only for guidance purpose, they are not in the final
 form.
 
-![image](storyboard_html_m2f618ec4.jpg)
+![image](pwv/images/storyboard_html_m2f618ec4.jpg)
 
-![image](storyboard_html_20c10fac.jpg)
+![image](pwv/images/storyboard_html_20c10fac.jpg)
 
 \7. Drawing lines is fun, and we can draw even close shapes with them.
 
@@ -112,9 +112,9 @@ and it can fill any shape. Just say the words, MASTER!
 
 \
 
-![image](storyboard_html_m240cd8ec.jpg)
+![image](pwv/images/storyboard_html_m240cd8ec.jpg)
 
-![image](storyboard_html_m1e79d654.jpg)
+![image](pwv/images/storyboard_html_m1e79d654.jpg)
 
 \9. Child: - Wow, this app is amazing. Does it have more surprises?
 
@@ -138,7 +138,7 @@ Just say the magic word, MASTER:
 
 \
 
-![image](storyboard_html_m4daa9cad.jpg)
+![image](pwv/images/storyboard_html_m4daa9cad.jpg)
 
 \
 
