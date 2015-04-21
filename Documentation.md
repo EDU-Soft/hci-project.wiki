@@ -26,3 +26,5 @@ Human Computer Interaction Course
  * http://pxdotpt.com/hci/2015/3/7/week-4-universal-principles-gestald-principles-personas-and-qoc
  * https://aisquared.wordpress.com/2011/04/11/questions-options-and-criteria/
  * https://docs.google.com/spreadsheets/d/1JnyuQTkfmooVPg7Kq2rngOAo-YolY_-DnssaBg3IEs0/edit#gid=0
+7. Sketches
+ * Template: http://www.flickr.com/photos/88005207@N00/3884016462/
