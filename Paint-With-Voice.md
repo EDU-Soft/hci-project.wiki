@@ -1,24 +1,19 @@
 Storyboard
 ----------
 
-Project Name: Paint With Voice
-------------------------------
-
-\
-
-\
-
 ![image](pwv/images/storyboard_html_4d57c6e8.jpg)
 
-![image](pwv/images/storyboard_html_53f9ae3d.jpg)
-
-\1. Our application’s design proposes a new interaction method with a
+1. Our application’s design proposes a new interaction method with a
 drawing application. Imagine a person that cannot use his/her hands in
 order to interact with a computer, but is able to speak to it. Thus we
 propose a drawing application that uses voice input in order to enable
 drawing, and this is *Paint With Voice*.
 
-\2. We can start from the following scenario:
+![image](pwv/images/storyboard_html_53f9ae3d.jpg)
+
+
+
+2. We can start from the following scenario:
 
 Dad: - Why are you sad, son?
 
