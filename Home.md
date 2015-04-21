@@ -1,1 +1,1 @@
-Welcome to the voice-geometry-painter wiki!
+Welcome to the hci-project wiki!
