@@ -117,3 +117,7 @@ Just say the magic word, MASTER:
 11) Well, we came a long road, but not for nothing, cause:
 
 *All's well that ends well*...thanks to *Paint With Voice*.
+
+## User flow
+
+![image](pwv/images/flow.png)
