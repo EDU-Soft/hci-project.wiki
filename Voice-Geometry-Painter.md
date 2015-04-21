@@ -12,5 +12,11 @@ For this idea we decided to go for two userflow designs:
 * A table-based design, found [here](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/userflows.docx)
 * A design inspired from [Signal v. Noise article ](https://signalvnoise.com/posts/1926-a-shorthand-for-designing-ui-flows) found [here](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/userflows/userflow_vgp.png).
 
+## Sketches
+Our beautifully drawn sketches can be seen [here](https://github.com/EDU-Soft/hci-project/tree/master/Design/VoiceGeometryPainter/sketches).
+
+## Wireframes
+Awesome _balsamiq_ generated .png moqups can be found in [this folder](https://github.com/EDU-Soft/hci-project/tree/master/Design/VoiceGeometryPainter/wireframes). You can also use our balsamiq project to open and see the basic transitions between the screens.
+
 ## Questions, options, criteria
 The document can be found [here](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/qoc.docx)
