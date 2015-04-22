@@ -18,6 +18,7 @@ Human Computer Interaction Course
  * Note  http://www.zanzino.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/m/u/music_note.jpg
  * Brush http://simpleicon.com/wp-content/uploads/brush.png
  * http://www.ffonts.net/LD-Music.font?text=Beetho
+ * http://www.ffonts.net/Drawing-Guides.font?text=vinci
 4. Storyboard
     * http://pxdotpt.com/hci/2015/3/14/week-5-user-flows-storyboards
     * https://aisquared.wordpress.com/2011/04/12/storyboards/
