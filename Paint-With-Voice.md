@@ -130,3 +130,24 @@ Just say the magic word, MASTER:
 
 ### Splash screen
 ![image](pwv/images/Splash Screen.png)
+
+### Main Screen (Pen Brush)
+![image](pwv/images/Main Screen Brush Pen.png)
+
+### Main Screen (Text Brush)
+![image](pwv/images/Main Screen Brush Text.png)
+
+### Main Screen (Shape)
+![image](pwv/images/Main Screen Shape.png)
+
+### Main Screen (Music)
+![image](pwv/images/Main Screen Music.png)
+
+### Help Screen
+![image](pwv/images/Help Screen.png)
+
+### Print Screen
+![image](pwv/images/PRINT SCREEN.png)
+
+### Printing Screen
+![image](pwv/images/PRINTING SCREEN.png)
