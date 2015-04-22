@@ -128,7 +128,7 @@ Just say the magic word, MASTER:
 
 ## Wireframing
 
-### Splash screen
+### Splash Screen
 ![image](pwv/images/Splash Screen.png)
 
 ### Main Screen (Pen Brush)
@@ -146,8 +146,8 @@ Just say the magic word, MASTER:
 ### Help Screen
 ![image](pwv/images/Help Screen.png)
 
-### Print Screen
+### Print Preview
 ![image](pwv/images/PRINT SCREEN.png)
 
-### Printing Screen
+### Printing Progress
 ![image](pwv/images/PRINTING SCREEN.png)
