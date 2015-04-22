@@ -124,7 +124,11 @@ Just say the magic word, MASTER:
 
 ## Sketches
 
-
+![image](pwv/images/sketch1.png)
+![image](pwv/images/sketch2.png)
+![image](pwv/images/sketch3.png)
+![image](pwv/images/sketch4.png)
+![image](pwv/images/sketch5.png)
 
 ## Wireframing
 
