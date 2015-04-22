@@ -29,3 +29,17 @@ Human Computer Interaction Course
  * https://docs.google.com/spreadsheets/d/1JnyuQTkfmooVPg7Kq2rngOAo-YolY_-DnssaBg3IEs0/edit#gid=0
 7. Sketches
  * Template: http://www.flickr.com/photos/88005207@N00/3884016462/
+8. Design patterns used in wireframes/prototypes:
+ * Center Stage
+ * Card Stack
+ * Closable Panels
+ * Right/left alignment
+ * Property Sheet
+ * Preview
+ * Progress indicator
+ * Cancelability
+ * Multi-level undo
+ * Command history
+ * WYSIWYG (What You See Is What You Get)
+ * Direct manipulation
+ * Selection
