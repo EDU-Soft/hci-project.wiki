@@ -10,7 +10,7 @@ Inspired by [CITYQUEST's Storyboard](http://static1.squarespace.com/static/520b8
 ## Userflow
 For this idea we decided to go for two userflow designs:
 * A table-based design, can be found inside the userflow folder [document userflow.docx](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/userflows/table_userflows.docx)
-* A design inspired from [Signal v. Noise article ](https://signalvnoise.com/posts/1926-a-shorthand-for-designing-ui-flows) found inside the userflow folder[document userflow_vgp](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/userflows/userflow_vgp.png).
+* A design inspired from [Signal v. Noise article ](https://signalvnoise.com/posts/1926-a-shorthand-for-designing-ui-flows) found inside the userflow folder [document userflow_vgp](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/userflows/userflow_vgp.png).
 
 ## Sketches
 Our beautifully drawn sketches can be seen [inside the sketches folder](https://github.com/EDU-Soft/hci-project/tree/master/Design/VoiceGeometryPainter/sketches).
