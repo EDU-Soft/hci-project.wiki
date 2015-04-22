@@ -14,9 +14,10 @@ Human Computer Interaction Course
  * http://www.sv-dimitrije.org/wp-content/uploads/2013/06/math-teacher.jpg
  * http://www.saffluence.com/wp-content/uploads/2013/05/57438223.jpg
  * http://young.hillingdon.gov.uk/index.jsp?articleid=14297
-3. Logo
+3. Logo & Fonts
  * Note  http://www.zanzino.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/m/u/music_note.jpg
  * Brush http://simpleicon.com/wp-content/uploads/brush.png
+ * http://www.ffonts.net/LD-Music.font?text=Beetho
 4. Storyboard
     * http://pxdotpt.com/hci/2015/3/14/week-5-user-flows-storyboards
     * https://aisquared.wordpress.com/2011/04/12/storyboards/
