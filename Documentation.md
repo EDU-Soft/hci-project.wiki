@@ -13,6 +13,7 @@ Human Computer Interaction Course
  * Used template: http://profs.info.uaic.ro/~stefan.negru/personas/
  * http://www.sv-dimitrije.org/wp-content/uploads/2013/06/math-teacher.jpg
  * http://www.saffluence.com/wp-content/uploads/2013/05/57438223.jpg
+ * http://young.hillingdon.gov.uk/index.jsp?articleid=14297
 3. Logo
  * Note  http://www.zanzino.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/m/u/music_note.jpg
  * Brush http://simpleicon.com/wp-content/uploads/brush.png
