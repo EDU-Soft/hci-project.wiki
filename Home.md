@@ -10,5 +10,5 @@ Our team is formed by:
 ## Marian Pinzariu
 ![Marian Pinzariu](https://scontent-vie.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11083903_804384032978956_1226771236078430321_n.jpg?oh=dbe4a49d4a5f4a1c7135d3b38acf2145&oe=55A479AC)
 
-## Marius Baciu
+## Marius Baciu (foto right)
 ![Marius Baciu](https://scontent-vie.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/10943863_751130818288788_7276960014671888054_n.jpg?oh=26ac6cb2c985f7babd0adb5a5bfa5e81&oe=55A20D00)
