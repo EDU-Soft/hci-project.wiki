@@ -174,3 +174,6 @@ Just say the magic word, MASTER:
 
 ## Prototype
 [You need to download our Balsamiq export in order to play with the prototype](https://github.com/EDU-Soft/hci-project/blob/master/Design/PaintWithVoice/wireframing/PaintWithVoice_Wireframe.bmpr)
+
+## Question, Options, Criteria
+The document can be found [here](http://htmlpreview.github.io/?https://github.com/EDU-Soft/hci-project/blob/master/Design/PaintWithVoice/QOC/QOC.htm).
