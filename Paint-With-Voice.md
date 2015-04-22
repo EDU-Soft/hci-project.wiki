@@ -134,34 +134,42 @@ Just say the magic word, MASTER:
 
 ### Splash Screen
 * Design Patterns: Center Stage
+
 ![image](pwv/images/Splash Screen.png)
 
 ### Main Screen (Pen Brush)
-* Design Patterns: Center Stage, WYSIWYG, Direct Manipulation, Closable Panels, Property Sheet, Command History, Multi-Level Undo
+* **Design Patterns:** Center Stage, WYSIWYG, Direct Manipulation, Closable Panels, Property Sheet, Command History, Multi-Level Undo
+
 ![image](pwv/images/Main Screen Brush Pen.png)
 
 ### Main Screen (Text Brush)
-* Design Patterns: Center Stage, WYSIWYG, Direct Manipulation, Closable Panels, Property Sheet, Command History, Multi-Level Undo
+* **Design Patterns:** Center Stage, WYSIWYG, Direct Manipulation, Closable Panels, Property Sheet, Command History, Multi-Level Undo
+
 ![image](pwv/images/Main Screen Brush Text.png)
 
 ### Main Screen (Shape)
-* Design Patterns: Center Stage, WYSIWYG, Direct Manipulation, Closable Panels, Property Sheet, Command History, Multi-Level Undo
+* **Design Patterns:** Center Stage, WYSIWYG, Direct Manipulation, Closable Panels, Property Sheet, Command History, Multi-Level Undo
+
 ![image](pwv/images/Main Screen Shape.png)
 
 ### Main Screen (Music)
-* Design Patterns: Center Stage, Closable Panels, Property Sheet
+* **Design Patterns:** Center Stage, Closable Panels, Property Sheet
+
 ![image](pwv/images/Main Screen Music.png)
 
 ### Help Screen
-* Design Patterns: Center Stage
+* **Design Patterns:** Center Stage
+
 ![image](pwv/images/Help Screen.png)
 
 ### Print Preview
-* Design Patterns: Center Stage, WYSIWYG, Property Sheet, Preview
+* **Design Patterns:** Center Stage, WYSIWYG, Property Sheet, Preview
+
 ![image](pwv/images/PRINT SCREEN.png)
 
 ### Printing Progress
-* Design Patterns: Center Stage, Progress Indicator, Cancelability
+* **Design Patterns:** Center Stage, Progress Indicator, Cancelability
+
 ![image](pwv/images/PRINTING SCREEN.png)
 
 ## Prototype
