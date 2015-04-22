@@ -19,4 +19,4 @@ Our beautifully drawn sketches can be seen [inside the sketches folder](https://
 Awesome _balsamiq_ generated .png moqups can be found in [the wireframes folder](https://github.com/EDU-Soft/hci-project/tree/master/Design/VoiceGeometryPainter/wireframes). You can also use our balsamiq project to open and see the basic transitions between the screens.
 
 ## Questions, options, criteria
-The document can be found in the design folder[document qoc.docx](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/qoc.docx)
+The document can be found in the design folder [document qoc.docx](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/qoc.docx)
