@@ -121,3 +121,12 @@ Just say the magic word, MASTER:
 ## User flow
 
 ![image](pwv/images/flow.png)
+
+## Sketches
+
+
+
+## Wireframing
+
+### Splash screen
+![image](pwv/images/Splash Screen.png)
