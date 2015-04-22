@@ -8,6 +8,9 @@ Human Computer Interaction Course
 
 1. General
  * http://www.teachingvisuallyimpaired.com/geometry--spatial-sense.html
+ * https://github.com/EDU-Soft/hci-project/tree/master/Design/VoiceGeometryPainter/wireframes
+ * http://arxiv.org/pdf/1001.2267.pdf
+ * http://www.eecs.qmul.ac.uk/~mlb/papers/HCI03.pdf
 2. Persona
  * http://pxdotpt.com/hci/2015/3/7/week-4-universal-principles-gestald-principles-personas-and-qoc
  * Used template: http://profs.info.uaic.ro/~stefan.negru/personas/
