@@ -155,3 +155,6 @@ Just say the magic word, MASTER:
 
 ### Printing Progress
 ![image](pwv/images/PRINTING SCREEN.png)
+
+## Prototype
+[You need to download our Balsamiq export in order to play with the prototype](https://github.com/EDU-Soft/hci-project/blob/master/Design/PaintWithVoice/wireframing/PaintWithVoice_Wireframe.bmpr)
