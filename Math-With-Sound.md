@@ -1,4 +1,4 @@
-# Voice Geometry Painter
+# Math With Sound
 
 ## Logo
 
