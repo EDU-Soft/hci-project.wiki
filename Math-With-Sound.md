@@ -17,4 +17,4 @@ Our beautifully drawn sketches can be seen on paper and will be uploaded afterwa
 Awesome _balsamiq_ generated .pdfcontains all the wireframes and can be found in [this folder](https://github.com/EDU-Soft/hci-project/blob/master/Design/MathWithSound/Wireframes/wireframes.pdf). You can also use our balsamiq project to open and see the basic transitions between the screens.
 
 ## Questions, options, criteria
-The document can be found [here](https://github.com/EDU-Soft/hci-project/blob/master/Design/VoiceGeometryPainter/qoc.docx)
+The document can be found [here](https://github.com/EDU-Soft/hci-project/blob/master/Design/MathWithSound/QOC.xlsx)
