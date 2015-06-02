@@ -2,7 +2,7 @@
 
 All reports were done using the page found at [http://students.info.uaic.ro/~lucian.tuca/voice-geometry-painter/whiteboard-page.html](http://students.info.uaic.ro/~lucian.tuca/voice-geometry-painter/whiteboard-page.html)
 
-For a complete analysis of the application we have ran the app through every testing tool found at [http://www.w3.org/WAI/ER/tools/](http://www.w3.org/WAI/ER/tools/)
+For a complete analysis of the application we have ran the app through every compatible testing tool found at [http://www.w3.org/WAI/ER/tools/](http://www.w3.org/WAI/ER/tools/)
 
 * [508 Checker](https://github.com/EDU-Soft/hci-project/blob/master/Final%20Deliverables/Accessibility%20Reports/508.png)
 
