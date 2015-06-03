@@ -1,10 +1,10 @@
 # New*** Deliverables
 
-* [Usability testing HTML5 document](../Usability-testing)
-* [Accessibility Evaluation Reports](../Accessibility-reports)
-* [Application User Guide](../User-guide)
-* [Video Demonstration](../Application-demo)
-* [Academic Report](../Academic-report)
+* [Usability testing HTML5 document](Usability-testing)
+* [Accessibility Evaluation Reports](Accessibility-reports)
+* [Application User Guide](User-guide)
+* [Video Demonstration](Application-demo)
+* [Academic Report](Academic-report)
 
 
 Welcome to our HCI Workplace!
