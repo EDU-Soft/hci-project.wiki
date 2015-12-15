@@ -9,7 +9,7 @@ Iubitori de datini și tradiții, purtători de vești bune și de zâmbete ascu
 
 * Colinde V-VIII: O ce veste minunată, Colind moldovenesc, Dimineața lui Crăciun, Astă seară-i seară mare, Am plecat să colindăm, Sus boieri nu mai dormiți. 
 
-	Pentru a ne aminti de sfânta noapte de Crăciun, vă invităm să urmărim împreună sceneta Nașterea Domnului, realizată de elevii claselor I-IV.
+Pentru a ne aminti de sfânta noapte de Crăciun, vă invităm să urmărim împreună sceneta Nașterea Domnului, realizată de elevii claselor I-IV.
 
 * Scenetă Nașterea Domnului
 
@@ -38,4 +38,4 @@ De colindat v-am colindat, de sorcovit v-am sorcovit, de urat nu v-am urat și-a
 Dragi invitați, dragi părinți, noi, elevii Școlii Gimnaziale „Petru Poni” Cucuteni, vă mulțumim că ați participat la serbarea noastră și sperăm că momentele prezentate de noi v-au făcut să vă bucurați de atmosfera sărbătorilor ce se apropie cu pași repezi. Nu puteam să încheiem această serbare decât cu ceea ce ne mândrim noi, locuitorii comunei Cucuteni: Cerbul de la Cucuteni.
 * Cerbul.
 
-	Vă mulțumim tuturor și vă dorim Sărbători binecuvântate! 
+**Vă mulțumim tuturor și vă dorim Sărbători binecuvântate!**
