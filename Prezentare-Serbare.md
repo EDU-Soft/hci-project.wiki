@@ -13,7 +13,7 @@ Pentru a ne aminti de sfânta noapte de Crăciun, vă invităm să urmărim împ
 
 * Scenetă Nașterea Domnului
 
- Știm cu toții că, nici o poveste de iarnă nu ar avea farmec fără venirea Moșului, care împarte zâmbete și daruri tuturor copiilor cuminți din lumea asta. Așa că haideți să aflăm împreună povestea lui Moș Crăciun.
+Știm cu toții că, nici o poveste de iarnă nu ar avea farmec fără venirea Moșului, care împarte zâmbete și daruri tuturor copiilor cuminți din lumea asta. Așa că haideți să aflăm împreună povestea lui Moș Crăciun.
 
 * Scenetă Povestea lui Moș Crăciun.
 
